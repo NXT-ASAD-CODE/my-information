@@ -14,7 +14,7 @@
 
 - 📝 I regularly write articles on [https://www.linkedin.com/in/asad-khan-353249349/](https://www.linkedin.com/in/asad-khan-353249349/)
 
-- 💬 Ask me about **figma,bootstrap**
+- 💬 Ask me about **React website using vite tailwind and MUI**
 
 - 📫 How to reach me **asadmulti786@gmail.com**
 
