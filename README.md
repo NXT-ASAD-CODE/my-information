@@ -34,7 +34,7 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=NXT-ASAD-CODE&show_icons=true&locale=en&layout=compact" alt="asadkhan-cs14" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=NXT-ASAD-CODE&show_icons=true&locale=en" alt="asadkhan-cs14"/></p>
-[![GitHub Streak](https://streak-stats.demolab.com/?user=NXT-ASAD-CODE)](https://git.io/streak-stats)
+<a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" /></a>
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=NXT-ASAD-CODE&" alt="asadkhan-cs14" /></p>
 ## 📈 Activity Graph
 <p align="center">
